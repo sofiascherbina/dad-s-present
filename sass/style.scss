@@ -1,0 +1,9 @@
+@import './utils/variables', './utils/mixins', './components/mainPage', './components/kids';
+*{
+    list-style-type: none;
+    text-decoration: none;
+}
+p{
+    margin: 0;
+    padding: 0;
+}

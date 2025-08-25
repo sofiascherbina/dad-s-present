@@ -1,0 +1,178 @@
+.note-div-bg{
+     position: absolute;
+     z-index: 999;
+     top: 0;
+     left: 0;
+     width: 100vw;
+     height: 100vh;
+      padding-top: 130px;
+     background-color:rgba($color:black, $alpha: 0.9);
+}
+.note-div{
+     width: 1000px;
+     height: 500px;
+     margin: 0 auto;
+     padding-top: 200px;
+     @include bg-img($img:url('/img/note-bg.jfif'));
+     border: none;
+     border-radius: 25px;
+     @include text();
+     text-shadow: 2px 2px 5px white;
+     text-align: center;
+}
+.got-btn{
+     width: 160px;
+     height: 80px;
+     margin-top: 50px;
+     background-color: inherit;
+     color: white;
+     box-shadow: 0 4px 10px #936a32; 
+     background-color: rgba($color: #D59D51, $alpha: 0.4);
+     border: none;
+     border-radius: 10px;
+
+     transition: transform 0.3s ease;
+     &:hover{
+        transform: scale(1.05);
+     }
+}
+
+
+.home-page{
+     position: relative;
+     width: 100vw;
+     height: 100vh;
+     padding-top: 40px;
+      background: linear-gradient(rgba(00, 00, 00, 0.4), rgba(00, 00, 00, 0.4)),
+            url('/img/main-bg.jpg') center/cover no-repeat;
+}
+.title{
+     width: 660px;
+     height: 360px;
+     margin: 0 auto;
+}
+.kids{
+     display: flex;
+     gap: 150px;
+}
+.kids-btn{
+     width: 200px;
+     height: 200px;
+     border: none;
+     border-radius: 10px;
+     @include text();
+     text-shadow: 2px 2px 5px white;
+       box-shadow: 0 4px 10px grey; 
+      transition: transform 0.3s ease;
+     &:hover{
+        transform: scale(1.05);
+     }
+}
+#sonya{
+     background: linear-gradient(rgba(00, 00, 00, 0.6), rgba(00, 00, 00, 0.6)),
+       url('/img/s-kid.jpg') center/cover no-repeat;
+}
+#katya{
+     background: linear-gradient(rgba(00, 00, 00, 0.6), rgba(00, 00, 00, 0.6)),
+       url('/img/k-kid.jfif') center/cover no-repeat;
+}
+#nazar{
+     background: linear-gradient(rgba(00, 00, 00, 0.6), rgba(00, 00, 00, 0.6)),
+  url('/img/n-kid.jfif') center/cover no-repeat;
+}
+
+
+.legend{
+     position: absolute;
+     bottom: 50px;
+     right: 100px;
+     border-radius: 25px;
+     width: 352px;
+     height: 469px;
+     box-shadow: 0px 10px 20px white; 
+     background: linear-gradient(rgba(00, 00, 00, 0.4), rgba(00, 00, 00, 0.4)),
+       url('/img/legend.png') center/cover no-repeat;
+       & p{
+          @include text();
+          text-shadow: 2px 2px 5px white;
+          text-align: center;
+          margin-top: 50px;
+       }
+}
+
+.legendary-vid-btn{
+     position: absolute;
+     top: 50px;
+     left: 50px;
+     padding-top: 100px;
+     @include text($size:20px);
+          text-shadow: 2px 2px 5px white;
+          text-align: center;
+     width: 250px;
+     height: 200px;
+     border: none;
+     background: linear-gradient(rgba(00, 00, 00, 0.4), rgba(00, 00, 00, 0.4)),
+       url('/img/legendary-pic.png') center/cover no-repeat;
+               transition: transform 0.3s ease;
+        &:hover{
+            transform: scale(1.05);
+        }
+};
+
+.legendary-vid-container-bg{
+     position: absolute;
+     z-index: 999;
+     top: 0;
+     left: 0;
+     width: 100vw;
+     height: 100vh;
+     padding-top: 100px;
+     background-color:rgba($color:black, $alpha: 0.9);
+}
+.legendary-vid-container{
+     width: 700px;
+     height: 600px;
+     margin: 0 auto;
+     overflow: hidden;
+}
+.legendary-vid{
+     width: 700px;
+     height: 600px;
+}
+.closeBtn{position: absolute;
+     top: 100px;
+     right: 150px;
+     width: 150px;
+     height: 100px;
+     background-color: inherit;
+     border: none;
+     transition: transform 0.3s ease;
+     &:hover{
+         transform: scale(1.05);
+     }
+}
+.reccoon-btn{
+     position: absolute;
+     bottom: 15px;
+     right: 450px;
+     width: 300px;
+     height: 300px;
+     background-color: inherit;
+     border: none;
+          transition: transform 0.3s ease;
+     &:hover{
+         transform: scale(1.05);
+     }
+}
+.cat{
+     position: absolute;
+     right: 170px;
+     top: -35px;
+     width: 300px;
+     height: 400px;
+}
+.balloon-cat{
+     position: absolute;
+     bottom: 15px;
+     left: 10px;
+}

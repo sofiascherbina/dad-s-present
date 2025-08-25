@@ -1,0 +1,112 @@
+.greetings-bg{
+    position: absolute;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100vw;     // повна ширина вікна
+    height: 100vh;
+    background-color:rgba($color:$golden-bg, $alpha: 0.5);
+}
+.greetings-container{
+    display: flex;
+    gap: 50px;
+    position: relative;
+    overflow: hidden;
+    transform: translate(15%, 5%);
+    width: 1300px;
+    height: 700px;
+    padding: 55px 55px;
+    border-radius: 49px;
+    background-color: $grey-bg;
+    & .close-btn{
+        right: 10px;
+        width: 150px;
+        height: 100px;
+        background-color: inherit;
+        border: none;
+        transition: transform 0.3s ease;
+        &:hover{
+            transform: scale(1.05);
+        }
+    }
+}
+.wishes{
+    width: 320px;
+    height: 550px;
+    border: 10px solid white;
+    overflow: hidden;
+    border-radius: 52px;
+    transition: transform 0.3s ease;
+     background: linear-gradient(rgba(00, 00, 00, 0.6), rgba(00, 00, 00, 0.6)),
+            url('/img/s-wish.jpg') center/cover no-repeat;
+        &:hover{
+            transform: scale(1.05);
+        }
+        & p{
+            display: none;
+        }
+}
+.wish-video{
+    width: 300px;
+}
+.photo-list{
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    column-gap: 50px;
+    width: 658px;
+    &-li{
+        width:250px;
+        height: 250px;
+        border: 10px solid white;
+        border-radius: 52px;
+        transition: transform 0.3s ease;
+        &:hover{
+            transform: scale(1.05);
+        }
+    }
+}
+.katya{
+    $icons: 'kukolka', 'fish' ,'nedovolnaK', 'santaK';
+    @each $icons-items in $icons{
+    .photo-#{$icons-items}{
+        background-image: url("../img/#{$icons-items}.png");
+        background-size: 250px 250px;
+        background-repeat: no-repeat;
+    }
+}   
+}
+
+.nazar{
+    $icons: 'alien', 'vtravi' ,'littleN', 'narukah';
+    @each $icons-items in $icons{
+    .photo-#{$icons-items}{
+        background-image: url("../img/#{$icons-items}.png");
+        background-size: 250px 250px;
+        background-repeat: no-repeat;
+    }
+}   
+}
+.sonya{
+    $icons: 'pikmiS', 'gopnik' ,'cutie', 'krutaya';
+    @each $icons-items in $icons{
+    .photo-#{$icons-items}{
+        background-image: url("../img/#{$icons-items}.png");
+        background-size: 250px 250px;
+        background-repeat: no-repeat;
+    }
+}   
+ & .wish-video{
+     display: none;
+ }
+& .wishes{
+    & p{
+        display: block;
+        margin-top: 100px;
+        @include text($size:20px);
+        text-shadow: 2px 2px 5px white;
+        text-align: center;
+        line-height: 30px;
+    }
+}
+}
